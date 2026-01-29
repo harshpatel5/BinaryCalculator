@@ -37,28 +37,26 @@ public class App
 		Binary binary2 = new Binary(input2);
         System.out.println("Second binary number: " + binary2.getValue());
 		
-		System.out.println();
-		System.out.println("====================================");
+	
 		System.out.println("           Operations               ");
-		System.out.println("====================================");
+
 		
-		// Perform Addition
+		
 		Binary sum = Binary.add(binary1, binary2);
 		System.out.println("Addition:       " + binary1.getValue() + " + " + binary2.getValue() + " = " + sum.getValue());
-		
-		// Perform OR
+	
 		Binary orResult = Binary.or(binary1, binary2);
 		System.out.println("Bitwise OR:     " + binary1.getValue() + " | " + binary2.getValue() + " = " + orResult.getValue());
 		
-		// Perform AND
+		
 		Binary andResult = Binary.and(binary1, binary2);
 		System.out.println("Bitwise AND:    " + binary1.getValue() + " & " + binary2.getValue() + " = " + andResult.getValue());
 		
-		// Perform Multiplication
+		
 		Binary product = Binary.multiply(binary1, binary2);
 		System.out.println("Multiplication: " + binary1.getValue() + " * " + binary2.getValue() + " = " + product.getValue());
 		
-		System.out.println("====================================");
+		
 		
 		scanner.close();
     }
